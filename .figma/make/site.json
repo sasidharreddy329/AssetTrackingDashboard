@@ -1,0 +1,10 @@
+{
+  "description": "Manage industrial assets, custody, transactions, operators, calibration, alerts, and reports from one centralized dashboard for manufacturing teams.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
